@@ -1,0 +1,37 @@
+# ABC BANK – DATA WAREHOUSE VALIDATION REPORT
+
+**Project:** Retail Banking Customer & Loan Analytics System  
+**Database:** ABC_Bank_DW  
+**Date:** 18 December 2026
+
+## 1. Warehouse Structure
+
+- 5 Dimension Tables
+- 2 Fact Tables
+
+## 2. Records Loaded
+
+| Table | Records |
+|---|---:|
+| DimCustomer | 50,000 |
+| DimBranch | 100 |
+| DimEmployee | 1,000 |
+| DimAccount | 70,000 |
+| DimLoan | 25,000 |
+| FactTransaction | 1,000,000 |
+| FactLoanPayment | 100,000 |
+| **Total** | **1,246,100** |
+
+## 3. Validation Results
+
+- Source vs Warehouse Record Counts: PASS
+- Duplicate Transaction IDs: PASS (0)
+- Duplicate Payment IDs: PASS (0)
+- Missing Transaction Fact Keys: PASS (0)
+- Missing Loan Payment Fact Keys: PASS (0)
+
+## 4. Conclusion
+
+The ABC Bank analytical warehouse has been populated successfully. All seven source-to-warehouse record counts match, and the tested fact-table key integrity checks passed.
+
+Further business-rule and financial-data validation may be performed during the analysis phase.

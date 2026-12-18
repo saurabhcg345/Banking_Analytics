@@ -1,0 +1,16 @@
+Validation,Result,Details
+Account_Master.csv duplicate rows,PASS,0 duplicates
+Branch_Master.csv duplicate rows,PASS,0 duplicates
+Customer_Master.csv duplicate rows,PASS,0 duplicates
+Employee_Master.csv duplicate rows,PASS,0 duplicates
+Loan_Master.csv duplicate rows,PASS,0 duplicates
+Loan_Payment_Fact.csv duplicate rows,PASS,0 duplicates
+Transaction_Fact.csv duplicate rows,PASS,0 duplicates
+Credit scores,PASS,0 invalid
+Negative EMI,PASS,0 remaining
+Negative loan outstanding,PASS,0 remaining
+Negative transaction amounts,PASS,0 remaining
+Account customer references,PASS,Account customer IDs checked
+Payment loan references,PASS,Payment loan IDs checked
+Loan date exceptions,REVIEW,13 require business review
+Payment date exceptions,REVIEW,95 require business review

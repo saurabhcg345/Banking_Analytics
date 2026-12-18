@@ -1,0 +1,10 @@
+Dataset,Column,Total_Records,Missing_Count,Missing_Percentage
+Account_Master,Balance,70000,210,0.3
+Branch_Master,Branch_Manager,100,2,2.0
+Customer_Master,City,50050,250,0.5
+Customer_Master,Annual_Income,50050,150,0.3
+Employee_Master,Department,1000,5,0.5
+Loan_Master,Approval_Date,25000,9950,39.8
+Loan_Master,Interest_Rate,25000,30,0.12
+Loan_Payment_Fact,Payment_Date,100000,10468,10.47
+Transaction_Fact,Merchant_Category,1000100,1000,0.1

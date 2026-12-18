@@ -1,0 +1,8 @@
+Dataset,Original_Records,Exact_Duplicate_Rows,Duplicate_Primary_Keys_Removed,Cleaned_Records,Records_Removed,Remaining_Missing_Cells
+Customer_Master,50050,50,0,50000,50,400
+Branch_Master,100,0,0,100,0,2
+Employee_Master,1000,0,0,1000,0,5
+Account_Master,70000,0,0,70000,0,210
+Loan_Master,25000,0,0,25000,0,9980
+Loan_Payment_Fact,100000,0,0,100000,0,10468
+Transaction_Fact,1000100,100,0,1000000,100,1000

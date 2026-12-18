@@ -1,0 +1,10 @@
+Dataset,Column,Missing_Count,Action
+Account_Master.csv,Balance,210,Preserved for review
+Branch_Master.csv,Branch_Manager,2,Preserved for review
+Customer_Master.csv,City,250,Preserved for review
+Customer_Master.csv,Annual_Income,150,Preserved for review
+Employee_Master.csv,Department,5,Preserved for review
+Loan_Master.csv,Approval_Date,9950,Preserved for review
+Loan_Master.csv,Interest_Rate,30,Preserved for review
+Loan_Payment_Fact.csv,Payment_Date,10468,Preserved for review
+Transaction_Fact.csv,Merchant_Category,1000,Preserved for review

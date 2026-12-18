@@ -1,0 +1,5 @@
+Dataset,Column,Issue,Affected_Records,Action
+Account_Master,Balance,Negative financial value,20,Flagged; not automatically changed
+Loan_Master,Outstanding_Amount,Negative financial value,20,Flagged; not automatically changed
+Loan_Payment_Fact,EMI_Amount,Negative financial value,20,Flagged; not automatically changed
+Transaction_Fact,Amount,Negative financial value,100,Flagged; not automatically changed

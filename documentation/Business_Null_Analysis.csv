@@ -1,0 +1,12 @@
+Dataset,Date_Column,Status,Total_Records,Missing_Dates,Payment_Status
+Loan_Master,Approval_Date, approved ,30,13,
+Loan_Master,Approval_Date,Active,5001,0,
+Loan_Master,Approval_Date,Approved,5034,0,
+Loan_Master,Approval_Date,Closed,4998,0,
+Loan_Master,Approval_Date,Pending,4854,4854,
+Loan_Master,Approval_Date,Rejected,5083,5083,
+Loan_Payment_Fact,Payment_Date,,50,6, paid 
+Loan_Payment_Fact,Payment_Date,,14577,14,Late
+Loan_Payment_Fact,Payment_Date,,10373,10373,Missed
+Loan_Payment_Fact,Payment_Date,,70149,71,Paid
+Loan_Payment_Fact,Payment_Date,,4851,4,Partially Paid

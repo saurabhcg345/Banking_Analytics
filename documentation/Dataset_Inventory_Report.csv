@@ -1,0 +1,8 @@
+Dataset,Records,Columns,Missing_Cells,Duplicate_Primary_Key_Records,Invalid_Foreign_Key_Records,Relationship_Mismatches
+Customer_Master,50050,13,400,50,0,0
+Branch_Master,100,7,2,0,0,0
+Employee_Master,1000,5,5,0,0,0
+Account_Master,70000,8,210,0,0,0
+Loan_Master,25000,11,9980,0,0,0
+Loan_Payment_Fact,100000,10,10468,0,0,0
+Transaction_Fact,1000100,10,1000,100,0,0

@@ -1,0 +1,101 @@
+Customer_ID,First_Name,Last_Name,DOB,Gender,City,State,Occupation,Annual_Income,Customer_Since,Customer_Segment,Risk_Category,Credit_Score
+CUST000073,Dakshesh,Trivedi,1987-02-07,Male,Surat,Gujarat,Government Employee,2770693.62,2012-04-25,Mass,Low,999
+CUST000579,Riya,Dada,1973-04-15,Male,Siliguri,West Bengal,Self Employed,752823.75,2024-08-30,Mass,High,999
+CUST000813,Harshil,D’Alia,1961-08-30,Female,Warangal,Telangana,Retired,307304.82,2015-08-22,Affluent,Low,999
+CUST001708,Onveer,Oza,1982-03-02,Female,Mumbai,Maharashtra,Self Employed,2350487.04,2021-03-10,Premium,High,999
+CUST002746,Shravya,Dass,2000-02-10,Female,Indore,Madhya Pradesh,Government Employee,2635891.67,2007-01-31,Mass Affluent,Low,999
+CUST003052,Aditya,Shukla,1952-02-19,Female,Chennai,Tamil Nadu,Salaried,2351952.79,2021-12-05,Premium,High,999
+CUST003076,Faras,Kapur,1976-11-22,Male,Lucknow,Uttar Pradesh,Government Employee,525798.63,2009-08-17,Affluent,Low,999
+CUST003122,Sudiksha,Merchant,1986-05-28,Male,Udaipur,Rajasthan,Student,2122340.18,2011-04-03,Mass Affluent,Medium,999
+CUST003484,Vedant,Sharma,1972-10-27,Male,Mumbai,Maharashtra,Student,1293778.28,2022-11-23,Affluent,Medium,999
+CUST003673,Daniel,Prakash,1992-03-17,Female,Mumbai,Maharashtra,Student,1091749.46,2009-01-11,Premium,Medium,999
+CUST004310,Sanya,Dhawan,1974-03-10,Male,Mangaluru,Karnataka,Salaried,2873316.75,2013-12-24,Premium,Low,999
+CUST004403,Yachana,Basak,2007-01-21,Male,Nagpur,Maharashtra,Student,1889411.15,2016-10-16,Mass Affluent,High,999
+CUST005013,Alexander,Wable,1977-05-23,Male,Hyderabad,Telangana,Retired,2829095.93,2022-07-31,Mass,Low,999
+CUST005223,Wridesh,Brahmbhatt,1964-09-22,Male,New Delhi,Delhi,Business,746610.97,2008-02-21,Mass,High,999
+CUST005425,Onkar,Keer,2006-06-29,Male,Warangal,Telangana,Student,2287978.05,2023-07-21,Mass,Medium,999
+CUST005534,Anmol,Ravi,1983-05-30,Male,Kolkata,West Bengal,Business,2626151.43,2018-01-11,Affluent,Low,999
+CUST005789,Karan,Cherian,1976-12-21,Male,Hyderabad,Telangana,Self Employed,1611713.58,2008-03-21,Mass,Low,999
+CUST005975,Darsh,Tella,1982-04-23,Male,Nashik,Maharashtra,Student,364239.55,2013-11-19,Premium,High,999
+CUST006947,Ridhi,Mani,1976-08-08,Male,Jaipur,Rajasthan,Student,1767827.18,2016-10-24,Premium,High,999
+CUST007363,Krishna,Chhabra,1972-06-11,Female,Bhopal,Madhya Pradesh,Self Employed,1621558.89,2012-06-11,Mass Affluent,Medium,999
+CUST009234,Aahana,Korpal,1967-08-15,Male,Madurai,Tamil Nadu,Government Employee,2878431.81,2020-03-24,Premium,Low,999
+CUST009657,Samesh,Khare,1956-12-04,Female,Warangal,Telangana,Salaried,1748865.86,2017-05-13,Mass,Medium,999
+CUST009674,Damyanti,Mody,1965-06-16,Female,Madurai,Tamil Nadu,Student,303278.9,2013-12-06,Mass Affluent,High,999
+CUST010202,Hamsini,Dayal,1979-04-11,Male,Mangaluru,Karnataka,Government Employee,635812.66,2009-05-20,Premium,Low,999
+CUST011370,Fariq,Sami,2001-06-23,Male,Udaipur,Rajasthan,Government Employee,2900459.68,2009-06-14,Affluent,Medium,999
+CUST011371,Mugdha,Bhakta,1985-09-30,Female,Bhopal,Madhya Pradesh,Student,2125718.58,2015-11-12,Premium,High,999
+CUST011969,Robert,Ramachandran,1993-03-04,Female,Mysuru,Karnataka,Self Employed,2460863.77,2021-09-30,Premium,Medium,999
+CUST013040,Edhitha,Barad,1985-11-27,Female,Jodhpur,Rajasthan,Salaried,1661656.48,2022-06-19,Premium,High,999
+CUST013092,Jackson,Dey,1991-01-31,Female,Agra,Uttar Pradesh,Retired,1858808.28,2018-01-11,Mass Affluent,High,999
+CUST013346,Nidhi,Kade,1975-03-16,Female,Nashik,Maharashtra,Student,2872891.27,2010-04-08,Affluent,High,999
+CUST014163,Siddharth,Biswas,2007-12-19,Male,Agra,Uttar Pradesh,Self Employed,173573.28,2012-03-10,Mass,High,999
+CUST015057,Reva,Prabhu,1987-01-01,Male,Warangal,Telangana,Self Employed,2357417.54,2018-06-26,Mass,High,999
+CUST016048,Darika,Randhawa,1982-04-30,Male,Udaipur,Rajasthan,Student,897798.71,2016-12-13,Premium,Low,999
+CUST017424,Faraj,Sarin,1983-04-27,Female,Lucknow,Uttar Pradesh,Retired,1713247.76,2009-06-14,Premium,Low,999
+CUST018469,Aadi,Bhatia,1958-11-18,Female,Kanpur,Uttar Pradesh,Self Employed,2639117.59,2021-07-20,Premium,Medium,999
+CUST018472,Chameli,Vohra,1955-02-04,Female,Kolkata,West Bengal,Business,2223120.06,2021-11-20,Mass,Low,999
+CUST018817,Riya,Saran,1957-02-14,Male,Siliguri,West Bengal,Salaried,1964398.52,2021-09-27,Mass,Medium,999
+CUST019370,Neha,Chaudhuri,2000-06-16,Male,Chennai,Tamil Nadu,Government Employee,463274.28,2016-04-30,Mass Affluent,Medium,999
+CUST019424,Ayushman,Om,1981-01-06,Female,Lucknow,Uttar Pradesh,Retired,2477849.03,2017-07-29,Affluent,Low,999
+CUST019853,Yashvi,Jayaraman,1987-07-13,Female,Chennai,Tamil Nadu,Government Employee,2631140.0,2007-07-06,Premium,Low,999
+CUST020593,Pratyush,Pau,2004-04-11,Female,Jaipur,Rajasthan,Salaried,1653930.87,2010-03-09,Affluent,Medium,999
+CUST021589,Pushti,Raja,1961-08-11,Male,Vadodara,Gujarat,Retired,2737622.65,2010-10-27,Mass,Low,999
+CUST021679,Ati,Uppal,2008-09-09,Female,Kanpur,Uttar Pradesh,Salaried,2270415.64,2022-02-24,Premium,Medium,999
+CUST022600,Yamini,Bhatia,1981-01-30,Female,Bengaluru,Karnataka,Salaried,942468.35,2026-09-25,Affluent,Medium,999
+CUST023063,Avi,Sampath,2006-05-04,Male,Siliguri,West Bengal,Student,2995602.47,2019-10-11,Affluent,Low,999
+CUST023733,Nisha,Mandal,1955-07-07,Female,Lucknow,Uttar Pradesh,Self Employed,1160998.59,2011-09-16,Mass,High,999
+CUST023881,Ekavir,Uppal,1960-08-10,Male,Bengaluru,Karnataka,Salaried,1481958.97,2022-02-07,Affluent,High,999
+CUST024088,Manbir,Parikh,2007-09-15,Male,Udaipur,Rajasthan,Self Employed,1125596.12,2009-10-09,Premium,High,999
+CUST024184,Nicholas,Gole,1972-02-08,Female,Madurai,Tamil Nadu,Government Employee,664580.8,2013-01-17,Mass Affluent,High,999
+CUST024570,Aarush,Taneja,1968-05-30,Male,Hyderabad,Telangana,Salaried,2716171.25,2016-04-11,Mass,Low,999
+CUST025752,Unni,Behl,1986-01-10,Female,New Delhi,Delhi,Retired,1497356.24,2025-01-17,Affluent,High,999
+CUST025929,Advay,Shukla,2008-02-25,Male,Chennai,Tamil Nadu,Retired,1594428.54,2018-06-21,Affluent,Medium,999
+CUST025998,Priya,Maharaj,1988-12-09,Male,Ahmedabad,Gujarat,Student,1035869.72,2015-01-21,Premium,Medium,999
+CUST026125,Yash,Sha,1959-01-18,Male,Indore,Madhya Pradesh,Government Employee,1453305.13,2009-12-01,Premium,High,999
+CUST026185,Jeremiah,Mishra,1975-06-21,Female,Warangal,Telangana,Salaried,1448975.61,2009-09-16,Affluent,Low,999
+CUST026584,Qarin,Radhakrishnan,1953-06-23,Female,Hyderabad,Telangana,Business,1327751.68,2022-04-16,Affluent,High,999
+CUST026775,Vasana,Dhar,2003-10-16,Male,Siliguri,West Bengal,Student,1590295.22,2008-06-10,Mass,High,999
+CUST028063,Udarsh,Acharya,2000-04-22,Female,Mangaluru,Karnataka,Retired,2580760.45,2018-03-30,Mass Affluent,Low,999
+CUST028153,Chatura,Sastry,1960-02-06,Female,Chennai,Tamil Nadu,Self Employed,2535014.56,2007-01-28,Mass Affluent,Medium,999
+CUST028807,Balvan,Misra,1974-10-26,Female,Hyderabad,Telangana,Salaried,695844.25,2014-09-20,Mass,Medium,999
+CUST029925,Udarsh,Shanker,2003-07-04,Male,New Delhi,Delhi,Government Employee,662119.49,2012-05-04,Affluent,High,999
+CUST029944,Eiravati,Wadhwa,1971-09-12,Female,Vadodara,Gujarat,Salaried,983266.85,2023-12-03,Mass,High,999
+CUST030084,Yug,Lad,1963-05-17,Male,Vadodara,Gujarat,Retired,693660.78,2008-02-17,Mass,Low,999
+CUST030215,Ladli,Gour,1961-03-03,Female,Hyderabad,Telangana,Salaried,2011001.82,2022-02-20,Premium,Medium,999
+CUST030870,Champak,Saxena,1980-07-21,Male,New Delhi,Delhi,Business,2332987.28,2026-09-05,Mass,High,999
+CUST031292,Pratyush,Sane,2007-07-04,Male,Agra,Uttar Pradesh,Retired,2571183.51,2021-02-18,Affluent,Medium,999
+CUST031843,Banjeet,Master,1977-01-19,Female,Jabalpur,Madhya Pradesh,Student,548856.1,2018-12-02,Mass,Medium,999
+CUST032996,Manthan,Lata,1986-11-19,Female,Kolkata,West Bengal,Government Employee,1798750.76,2007-09-23,Mass,High,999
+CUST033990,Harshil,Mann,1957-10-27,Female,Surat,Gujarat,Business,2773640.8,2023-11-19,Mass,Low,999
+CUST034222,Farhan,Rama,1979-10-28,Male,Warangal,Telangana,Salaried,1357428.27,2016-08-11,Affluent,Low,999
+CUST034317,Lopa,Konda,1981-08-26,Male,Hyderabad,Telangana,Salaried,1825671.51,2023-03-10,Premium,High,999
+CUST034497,Samuel,Kothari,1996-01-14,Male,Hyderabad,Telangana,Student,1643670.34,2013-10-22,Mass,Medium,999
+CUST034813,Aahana,Aggarwal,1980-02-25,Male,Coimbatore,Tamil Nadu,Self Employed,416634.98,2009-11-20,Premium,Medium,999
+CUST035597,Anay,Radhakrishnan,1958-11-13,Female,Surat,Gujarat,Student,2237181.2,2017-08-10,Premium,Low,999
+CUST035659,Vasana,Ben,1978-09-06,Female,Udaipur,Rajasthan,Business,871922.73,2012-09-22,Affluent,Medium,999
+CUST037153,Zinal,Rege,2001-06-16,Male,Indore,Madhya Pradesh,Retired,800296.99,2017-10-10,Mass,Low,999
+CUST037373,Vrishti,Virk,1970-06-19,Male,Jaipur,Rajasthan,Business,363505.08,2010-10-27,Affluent,High,999
+CUST037536,Pooja,More,1990-11-20,Male,New Delhi,Delhi,Business,604883.41,2019-07-08,Affluent,Medium,999
+CUST037824,Vinaya,Kara,1967-10-08,Female,Warangal,Telangana,Retired,2832321.64,2018-09-10,Mass Affluent,Low,999
+CUST038541,Vrishti,Chanda,1964-09-22,Female,Amravati,Maharashtra,Salaried,2796375.36,2015-02-10,Mass Affluent,Medium,999
+CUST038688,Aashi,Lalla,2000-11-02,Female,Mysuru,Karnataka,Business,2155617.94,2014-02-07,Affluent,Low,999
+CUST040189,Amaira,Chadha,1989-05-17,Female,Pune,Maharashtra,Business,990518.35,2012-04-01,Mass,Low,999
+CUST040380,Krishna,Sarna,1989-11-29,Male,Mangaluru,Karnataka,Retired,2363558.84,2026-09-17,Mass,Low,999
+CUST040525,Upasna,Peri,1965-04-06,Male,New Delhi,Delhi,Retired,644933.88,2011-01-22,Affluent,High,999
+CUST040542,Avni,Purohit,1975-11-04,Male,Hyderabad,Telangana,Student,1974462.34,2017-07-24,Mass Affluent,Medium,999
+CUST041131,Nathan,Sant,1986-01-21,Male,Warangal,Telangana,Government Employee,920935.89,2007-02-01,Mass,Low,999
+CUST042010,Sara,Malhotra,1993-08-07,Female,Nashik,Maharashtra,Retired,1117235.27,2014-10-27,Premium,Low,999
+CUST042536,Bakhshi,Hari,1955-08-19,Male,Madurai,Tamil Nadu,Self Employed,777273.25,2008-01-15,Mass,Medium,999
+CUST043137,Gabriel,Sathe,1976-11-04,Female,Warangal,Telangana,Retired,2477728.17,2012-10-06,Mass Affluent,Low,999
+CUST043984,Ranbir,Sangha,1957-04-04,Female,Vadodara,Gujarat,Self Employed,2278149.17,2012-08-08,Affluent,Low,999
+CUST044021,Bhavani,Balay,1957-02-03,Female,Ahmedabad,Gujarat,Business,381768.0,2018-07-29,Premium,Low,999
+CUST044321,Xiti,Madan,2007-07-29,Male,Jaipur,Rajasthan,Retired,1513848.63,2013-04-18,Mass Affluent,Low,999
+CUST044519,Ojas,Wable,2002-05-19,Female,Agra,Uttar Pradesh,Retired,2852802.49,2022-02-12,Mass,High,999
+CUST045802,Chaman,Dixit,1981-03-29,Female,Kolkata,West Bengal,Student,1259309.38,2018-08-17,Affluent,Medium,999
+CUST046156,Ladli,Atwal,1998-10-02,Male,Pune,Maharashtra,Government Employee,898334.35,2009-03-15,Affluent,Low,999
+CUST046453,Orinder,Cherian,1955-02-08,Female,Nagpur,Maharashtra,Retired,1999875.65,2018-06-09,Premium,Low,999
+CUST046800,Zinal,Kar,2002-03-14,Male,New Delhi,Delhi,Self Employed,412257.72,2011-03-08,Premium,Low,999
+CUST047964,Ekiya,Guha,1989-10-17,Male,Kolkata,West Bengal,Business,2072402.58,2012-02-14,Affluent,Medium,999
+CUST048094,Aarnav,Vig,1955-10-21,Male,Kolkata,West Bengal,Business,1174732.36,2024-09-16,Mass Affluent,Medium,999
+CUST048515,Darsh,Mall,2008-03-02,Male,Nashik,Maharashtra,Business,499799.57,2017-02-06,Affluent,Medium,999

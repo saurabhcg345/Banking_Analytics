@@ -1,0 +1,72 @@
+Dataset,Column Name,Data Type,Description,Business Rules
+
+Customer_Master,Customer_ID,VARCHAR(20),Unique customer identifier,Primary Key
+Customer_Master,First_Name,VARCHAR(50),Customer first name,Mandatory
+Customer_Master,Last_Name,VARCHAR(50),Customer last name,Mandatory
+Customer_Master,DOB,DATE,Customer date of birth,Must be a valid date
+Customer_Master,Gender,VARCHAR(20),Customer gender,Standardised categories
+Customer_Master,City,VARCHAR(100),Customer city,Review missing values
+Customer_Master,State,VARCHAR(100),Customer state,Valid Indian state
+Customer_Master,Occupation,VARCHAR(100),Customer occupation,Standardised text
+Customer_Master,Annual_Income,DECIMAL(15,2),Annual customer income,Must be non-negative
+Customer_Master,Customer_Since,DATE,Customer relationship start date,Valid date
+Customer_Master,Customer_Segment,VARCHAR(30),Customer business segment,Standardised categories
+Customer_Master,Risk_Category,VARCHAR(30),Customer risk classification,Standardised categories
+Customer_Master,Credit_Score,SMALLINT,Customer credit score,Expected range 300-900
+
+Account_Master,Account_ID,VARCHAR(20),Unique account identifier,Primary Key
+Account_Master,Customer_ID,VARCHAR(20),Account owner,Foreign Key to Customer_Master
+Account_Master,Branch_ID,VARCHAR(10),Account branch,Foreign Key to Branch_Master
+Account_Master,Account_Type,VARCHAR(30),Type of bank account,Standardised categories
+Account_Master,Open_Date,DATE,Account opening date,Valid date
+Account_Master,Balance,DECIMAL(15,2),Current account balance,Negative values require review
+Account_Master,Status,VARCHAR(20),Account operational status,Standardised categories
+Account_Master,Minimum_Balance,DECIMAL(15,2),Required minimum balance,Must be non-negative
+
+Transaction_Fact,Transaction_ID,VARCHAR(30),Unique transaction identifier,Primary Key
+Transaction_Fact,Account_ID,VARCHAR(20),Account involved,Foreign Key to Account_Master
+Transaction_Fact,Customer_ID,VARCHAR(20),Customer involved,Must match account owner
+Transaction_Fact,Transaction_Date,DATETIME,Transaction date and time,Valid date and time
+Transaction_Fact,Transaction_Type,VARCHAR(30),Transaction classification,Credit Debit Transfer Cash Withdrawal Cash Deposit
+Transaction_Fact,Channel,VARCHAR(30),Transaction channel,ATM Branch Mobile App Internet Banking UPI POS
+Transaction_Fact,Amount,DECIMAL(15,2),Transaction amount,Negative values require review
+Transaction_Fact,Merchant_Category,VARCHAR(50),Merchant business category,Review missing values
+Transaction_Fact,City,VARCHAR(100),Transaction location,Standardised text
+Transaction_Fact,Status,VARCHAR(20),Transaction processing status,Standardised categories
+
+Loan_Master,Loan_ID,VARCHAR(20),Unique loan identifier,Primary Key
+Loan_Master,Customer_ID,VARCHAR(20),Loan applicant,Foreign Key to Customer_Master
+Loan_Master,Branch_ID,VARCHAR(10),Loan processing branch,Foreign Key to Branch_Master
+Loan_Master,Loan_Type,VARCHAR(30),Loan product type,Personal Home Car Education Business
+Loan_Master,Application_Date,DATE,Loan application date,Valid date
+Loan_Master,Approval_Date,DATE,Loan approval date,Required for approved loans
+Loan_Master,Loan_Amount,DECIMAL(15,2),Original loan amount,Must be positive
+Loan_Master,Interest_Rate,DECIMAL(5,2),Annual loan interest rate,Review missing values
+Loan_Master,Tenure_Months,SMALLINT,Loan repayment duration,Must be positive
+Loan_Master,Status,VARCHAR(20),Loan application status,Approved Rejected Pending Active Closed
+Loan_Master,Outstanding_Amount,DECIMAL(15,2),Remaining loan amount,Must be non-negative
+
+Loan_Payment_Fact,Payment_ID,VARCHAR(20),Unique payment identifier,Primary Key
+Loan_Payment_Fact,Loan_ID,VARCHAR(20),Associated loan,Foreign Key to Loan_Master
+Loan_Payment_Fact,Customer_ID,VARCHAR(20),Customer making payment,Must match loan customer
+Loan_Payment_Fact,Due_Date,DATE,Scheduled payment date,Valid date
+Loan_Payment_Fact,Payment_Date,DATE,Actual payment date,Blank for missed payments
+Loan_Payment_Fact,EMI_Amount,DECIMAL(15,2),Scheduled EMI amount,Must be non-negative
+Loan_Payment_Fact,Principal,DECIMAL(15,2),Principal component of EMI,Must be non-negative
+Loan_Payment_Fact,Interest,DECIMAL(15,2),Interest component of EMI,Must be non-negative
+Loan_Payment_Fact,Payment_Status,VARCHAR(30),Payment outcome,Paid Late Missed Partially Paid
+Loan_Payment_Fact,Days_Past_Due,SMALLINT,Days payment is overdue,Must be non-negative
+
+Branch_Master,Branch_ID,VARCHAR(10),Unique branch identifier,Primary Key
+Branch_Master,Branch_Name,VARCHAR(100),Branch name,Mandatory
+Branch_Master,City,VARCHAR(100),Branch city,Standardised text
+Branch_Master,State,VARCHAR(100),Branch state,Valid Indian state
+Branch_Master,Region,VARCHAR(50),Bank operating region,Standardised categories
+Branch_Master,Branch_Manager,VARCHAR(100),Branch manager name,Review missing values
+Branch_Master,Opening_Date,DATE,Branch opening date,Valid date
+
+Employee_Master,Employee_ID,VARCHAR(20),Unique employee identifier,Primary Key
+Employee_Master,Employee_Name,VARCHAR(100),Employee full name,Mandatory
+Employee_Master,Branch_ID,VARCHAR(10),Employee branch,Foreign Key to Branch_Master
+Employee_Master,Department,VARCHAR(50),Employee department,Review missing values
+Employee_Master,Designation,VARCHAR(50),Employee job designation,Standardised categories

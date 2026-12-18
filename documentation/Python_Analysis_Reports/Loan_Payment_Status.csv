@@ -1,0 +1,5 @@
+Payment_Status,Total_Payments,Total_EMI_Amount,Average_Days_Past_Due
+Paid,70199,6039439503.6,0.01
+Late,14577,1242051298.41,44.87
+Missed,10373,877454231.51,88.23
+Partially Paid,4851,411686533.51,30.06

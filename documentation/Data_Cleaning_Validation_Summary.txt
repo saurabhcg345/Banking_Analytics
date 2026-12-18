@@ -1,0 +1,54 @@
+# ABC BANK
+## Data Cleaning & Validation Summary
+
+### 1. Project Overview
+The purpose of this activity was to perform first-pass data cleaning and validation on the Retail Banking Customer & Loan Analytics datasets.
+
+### 2. Dataset Summary
+
+| Dataset | Original Records | Cleaned Records |
+|---|---:|---:|
+| Customer Master | 50,050 | 50,000 |
+| Branch Master | 100 | 100 |
+| Employee Master | 1,000 | 1,000 |
+| Account Master | 70,000 | 70,000 |
+| Loan Master | 25,000 | 25,000 |
+| Loan Payment Fact | 100,000 | 100,000 |
+| Transaction Fact | 1,000,100 | 1,000,000 |
+| **Total** | **1,246,250** | **1,246,100** |
+
+### 3. Cleaning Activities Performed
+- Removed 150 duplicate records.
+- Standardised whitespace and selected categorical text values.
+- Preserved missing values for further investigation.
+- Identified negative financial values for review.
+- Retained the original raw datasets unchanged.
+- Saved cleaned datasets separately.
+
+### 4. Validation Results
+- All seven cleaned datasets were processed successfully.
+- Zero duplicate rows were detected during final validation.
+- Record counts were verified.
+- Missing values were retained rather than automatically replaced.
+
+### 5. Outstanding Data Quality Considerations
+- Missing customer, account, employee and branch information requires review.
+- Missing approval dates for approved loans require investigation.
+- Missing payment dates for non-missed payments require investigation.
+- Negative financial values require business validation.
+- Invalid credit scores require review.
+
+### 6. Output Files
+- Seven cleaned CSV datasets in the cleaned_data folder.
+- Data_Cleaning_Summary.csv
+- Data_Cleaning_Issues.csv
+- Dataset_Inventory_Report.csv
+- Data_Profiling_Report.csv
+- Missing_Values_Report.csv
+- Exception reports for missing dates.
+
+### 7. Conclusion
+The first-pass data cleaning and validation activity was completed successfully. The cleaned datasets are ready for the next stage, subject to resolution or documented acceptance of outstanding data quality exceptions.
+
+**Prepared by:** Business Analysis Team  
+**Organisation:** ABC Bank

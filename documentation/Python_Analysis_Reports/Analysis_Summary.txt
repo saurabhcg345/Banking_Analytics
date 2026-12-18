@@ -1,0 +1,5 @@
+ABC BANK - PYTHON BUSINESS ANALYSIS
+=============================================
+Reports generated: 15
+Reports failed: 0
+Output folder: D:\work\Banking_Analytics\documentation\Python_Analysis_Reports
